@@ -28,6 +28,15 @@ If you haven't done so already, install the dependencies called for by the
 
     </details>
 
+## Getting the source code
+
+1. Clone the repo<br>
+   `git clone https://github.com/Homebrodot/Godot`
+2. Navigate to the cloned repo<br>
+   `cd Godot`
+3. Checkout the `main/2.1` branch<br>
+   `git checkout origin/main/2.1`
+
 ## Building
 
 1. Run `scons platform=psp` in the root of the repo.
