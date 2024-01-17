@@ -1,3 +1,14 @@
 # Welcome to the Homebrodot wiki!
 
-Here you will find the `Porting Godot` guides/documentation, which are used as a reference as to how to port Godot to various platforms.
+Here you will find documentation on building our existing ports of Godot to homebrew platforms, as well as the [Porting Godot] guide which is used as a reference as to how to port Godot to various platforms.
+
+To get started with building, select a platform below:
+
+- [\*New\* Nintendo 3DS (Godot 2.1)]()
+- [PlayStation Portable (Godot 2.1)]()
+- [Nintendo Switch (Godot 3.5)]()
+- [PlayStation Vita (Godot 3.5)]()
+- [Nintendo 3DS (Godot 4.x)]()
+- [Wii U (Godot 4.x)]()
+
+[Porting Godot]:./Porting-Godot
