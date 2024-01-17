@@ -58,7 +58,7 @@ your PlayStation Vita or PlayStation TV with VitaShell.
 
 # Need help?
 
-Either make an issue on this repo, or join the [Discord](https://discordapp.com/invite/yUC3rUk)!
+Either make an issue on this repo, or join the [Discord](https://discordapp.com/invite/yUC3rUk "Homebrodot - Godot Homebrew Hub")!
 
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [VitaSDK]:https://vitasdk.org/
