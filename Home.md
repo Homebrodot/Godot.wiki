@@ -5,13 +5,13 @@ Here you will find documentation on building our existing ports of Godot to home
 To get started with building, select a platform below:
 
 - Godot 2.1
-  - [\*New\* Nintendo 3DS]()
+  - [Nintendo 3DS]()
   - [PlayStation Portable](./Building-Godot-2.1-for-PlayStation-Portable)
 - Godot 3.5
   - [Nintendo Switch](./Building-Godot-3.5-for-Nintendo-Switch)
   - [PlayStation Vita](./Building-Godot-3.5-for-PlayStation-Vita)
 - Godot 4.x
-  - [Nintendo 3DS]()
+  - [\*New\* Nintendo 3DS]()
   - [Nintendo Wii U]()
 
 [Porting Godot]:./Porting-Godot
