@@ -1,5 +1,3 @@
-# Building for PS Vita or PS TV
-
 These steps must be done under Linux / Windows Subsystem for Linux (WSL).
 
 ## Dependencies
