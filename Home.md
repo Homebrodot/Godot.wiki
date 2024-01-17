@@ -6,8 +6,8 @@ To get started with building, select a platform below:
 
 - [\*New\* Nintendo 3DS (Godot 2.1)]()
 - [PlayStation Portable (Godot 2.1)](./Building-Godot-2.1-for-PlayStation-Portable)
-- [Nintendo Switch (Godot 3.5)]()
-- [PlayStation Vita (Godot 3.5)]()
+- [Nintendo Switch (Godot 3.5)](./Building-Godot-3.5-for-Nintendo-Switch)
+- [PlayStation Vita (Godot 3.5)](./Building-Godot-3.5-for-PlayStation-Vita)
 - [Nintendo 3DS (Godot 4.x)]()
 - [Wii U (Godot 4.x)]()
 
