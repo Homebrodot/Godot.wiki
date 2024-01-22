@@ -56,7 +56,7 @@ it will generate a homebrew `EBOOT.PBP` file that can be copied to your PSP unde
 
 # Need help?
 
-Either make an issue on this repo, or join the [Discord](https://discordapp.com/invite/yUC3rUk "Homebrodot - Godot Homebrew Hub")!
+Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
 
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [pspdev]:https://pspdev.github.io/
