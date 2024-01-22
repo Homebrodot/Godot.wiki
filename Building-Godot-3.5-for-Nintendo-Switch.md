@@ -46,7 +46,7 @@ will allow the output of the console to be viewed on PC.
 
 # Need help?
 
-Either make an issue on this repo, or join the [Discord](https://discordapp.com/invite/yUC3rUk "Homebrodot - Godot Homebrew Hub")!
+Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
 
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [devkitPro pacman]:https://devkitpro.org/wiki/devkitPro_pacman
