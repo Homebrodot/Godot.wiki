@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Compiling Homebrodot](Compiling-Homebrodot)
+* Compiling Homebrodot
   * 2.x
     * [2.1 for PlayStation Portable](Building-Godot-2.1-for-PlayStation-Portable)
     * [2.1 for 3DS](Building-Godot-2.1-for-Nintendo-3DS)
