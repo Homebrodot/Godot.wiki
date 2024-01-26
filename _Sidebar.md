@@ -1,19 +1,19 @@
-* [Home](Home)
-* Compiling Homebrodot
-  * 2.x
-    * [2.1 for PlayStation Portable](Building-Godot-2.1-for-PlayStation-Portable)
-    * [2.1 for 3DS](Building-Godot-2.1-for-Nintendo-3DS)
-  * 3.x
-    * [3.5 for Nintendo Switch](Building-Godot-3.5-for-Nintendo-Switch)
-    * [3.5 for Playstation Vita](Building-Godot-3.5-for-Playstation-Vita)
-  * 4.x
-* [Porting Godot](Porting-Godot)
-  * 2.x
-  * 3.x
-  * [4.x](Porting‐Godot‐4‐Overview)
-    * [OS](Porting‐Godot‐4‐OS)
-    * [Threading](Porting‐Godot‐4‐Threading)
-    * Core
-    * Audio
+# [Home](Home)
+# Compiling Homebrodot
+* 2.x
+  * [2.1 for PlayStation Portable](Building-Godot-2.1-for-PlayStation-Portable)
+  * [2.1 for 3DS](Building-Godot-2.1-for-Nintendo-3DS)
+* 3.x
+  * [3.5 for Nintendo Switch](Building-Godot-3.5-for-Nintendo-Switch)
+  * [3.5 for Playstation Vita](Building-Godot-3.5-for-Playstation-Vita)
+* 4.x
+# [Porting Godot](Porting-Godot)
+* 2.x
+* 3.x
+* [4.x](Porting‐Godot‐4‐Overview)
+  * [OS](Porting‐Godot‐4‐OS)
+  * [Threading](Porting‐Godot‐4‐Threading)
+  * Core
+  * Audio
 
 
