@@ -7,6 +7,9 @@
   * [3.5 for Nintendo Switch](Building-Godot-3.5-for-Nintendo-Switch)
   * [3.5 for Playstation Vita](Building-Godot-3.5-for-Playstation-Vita)
 * 4.x
+  * "New" Nintendo 3DS
+  * Nintendo Wii U
+  * Nintendo Switch
 # [Porting Godot](Porting-Godot)
 * 2.x
 * 3.x
