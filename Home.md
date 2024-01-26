@@ -1,6 +1,6 @@
 # Welcome to the Homebrodot wiki!
 
-Here you will find documentation on building our existing ports of Godot to homebrew platforms, as well as the [Porting Godot] guide which is used as a reference as to how to port Godot to various platforms.
+Here you will find documentation on building our existing ports of Godot to homebrew platforms, as well as the [Porting Godot] docs, which are a WIP a documentation on Godot's internal structures to aid in porting Godot to various platforms.
 
 To get started with building, select a platform below:
 
