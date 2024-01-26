@@ -12,6 +12,7 @@
   * 3.x
   * [4.x](Porting‐Godot‐4‐Overview)
     * [OS](Porting‐Godot‐4‐OS)
+    * [Threading](Porting‐Godot‐4‐Threading)
     * Core
     * Audio
 
