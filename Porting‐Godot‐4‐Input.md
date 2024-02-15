@@ -1,7 +1,7 @@
 # Overview
 Implementing input is a mostly freeform system in Godot 4; *most* of the platform code could be doing pretty much anything, *as long* as it updates the `Input` singleton.
 
-## Input singletone API:
+## Input singleton API:
 `joy_button(int p_device, JoyButton p_button, bool p_pressed)`
 * Processes an input from a joypad device.
 * Params:
