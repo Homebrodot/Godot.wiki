@@ -7,6 +7,7 @@ The input singleton can be split into two general groups: `Joypad`, and regular 
 * Keyboard and mouse are implemented as regular events, which means the engine only expects/reacts to one source for those inputs. Inputs are passed to the API in a "This input has occurred" format.
 * Up to 16 independent `Joypad` sources can be connected at once. Each `Joypad` has a unique ID, which is retrieved and managed by the singleton. Inputs from joypads are passed to the API in a "This input has occurred on this device" format, with an attached ID referring to the source Joypad.
 
+API functions:
 * Enumerator values can be found in `core/input/input_enum.h` (as of writing this)
 * The input singleton itself is in `core/input/input.h`. **Do not** call the `Input` class for the API directly: Instead, grab a pointer to the singleton via `Input:get_singleton()` and call the functions of that.
 
