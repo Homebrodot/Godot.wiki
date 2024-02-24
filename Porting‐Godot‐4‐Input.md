@@ -7,9 +7,9 @@ The input singleton can be split into two general groups: `Joypad`, and regular 
 * Keyboard and mouse are implemented as regular events, which means the engine only expects/reacts to one source for those inputs. Inputs are passed to the API in a "This input has occurred" format.
 * Up to 16 independent `Joypad` sources can be connected at once. Each `Joypad` has a unique ID, which is retrieved and managed by the singleton. Inputs from joypads are passed to the API in a "This input has occurred on this device" format, with an attached ID referring to the source Joypad.
 
-API functions:
-* Enumerator values can be found in `core/input/input_enum.h` (as of writing this)
-* The input singleton itself is in `core/input/input.h`. **Do not** call the `Input` class for the API directly: Instead, grab a pointer to the singleton via `Input:get_singleton()` and call the functions of that.
+A couple of notes:
+* Input types for the Joypad and mouse are stored in enumerators, which can be found in `core/input/input_enum.h` (as of writing this)
+* The input singleton itself is in `core/input/input.h`. **Do not** call the `Input` class for the API directly: Instead, grab a pointer to the singleton via `Input:get_singleton()` and call functions from that.
 
 | Function name                                                  | Return value | Parameters                                                                                                                                                                                             | Description                                             |
 | -------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
@@ -21,8 +21,9 @@ API functions:
 # What MUST Be Implemented
 
 * A function to process inputs, which should probably be run every loop within `OS:run()` for your platform.
-* Your input system must talk to the `Input` singleton for Godot to process inputs. 
+* Your input system must talk to the `Input` singleton for Godot to process inputs.
 
 # What Is Optional
 
-* Implementing more than one input type (eg. keyboard and joypads). 
+* Implementing keyboard.
+* Implementing more than one input type (eg. keyboard and joypads). If you are implementing a singular Joypad (eg. handheld), you still need to make sure it is mapped to an ID.
