@@ -21,5 +21,6 @@
   * Core
   * Audio
   * [Input](Porting‐Godot‐4‐Input)
+  * [Exporting](Porting-Godot-4-Exporting)
 
 
