@@ -11,6 +11,7 @@
   * Nintendo Wii U
   * Nintendo Switch
 # [Porting Godot](Porting-Godot)
+* [Simple SCons guide](SCons-simplified)
 * 2.x
 * 3.x
   * [Input](Porting‐Godot‐3‐Input
