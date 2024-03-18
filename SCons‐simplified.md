@@ -1,5 +1,11 @@
 # Overview
-SCons is a build system which is used by Godot, and as such, is used by all platform implementations. SCons scripts are small python scripts that serve the same general purpose that a makefile traditionally would, making them a very friendly option for doing makefile-like things in a familiar syntax.
+SCons is a build system which is used by Godot, and as such, is used by all platform implementations. SCons scripts are small python scripts that serve the same general purpose that a makefile traditionally would, making them a very friendly option for doing makefile-like things in a familiar syntax. It uses an environment variable to configure the wheres, whats, whys, and hows of the compiler Godot will be using.
+
+## Commonly used environment variables
+
+`CC` is the directory of the C compiler.
+`CXX` is the directory of the C++ compiler.
+`LD` is the directory of the linker.
 
 ## Useful tips
 
