@@ -4,7 +4,9 @@ SCons is a build system which is used by Godot, and as such, is used by all plat
 ## Commonly used environment variables
 
 `CC` is the directory of the C compiler.
+
 `CXX` is the directory of the C++ compiler.
+
 `LD` is the directory of the linker.
 
 ## Useful tips
