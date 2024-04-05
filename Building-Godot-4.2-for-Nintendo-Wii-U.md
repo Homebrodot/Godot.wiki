@@ -14,12 +14,12 @@ If you haven't done so already, install the dependencies called for by the [offi
 2. Navigate to the cloned repo<br>
    `cd Godot`
 3. Checkout the `4.2` branch<br>
-   `git checkout origin/4.2`
+`git checkout origin/4.2`
 
 ## Building
 
 1. Run `scons platform=wiiu` in the root of the repo.
-   Add `target=template_release` to the end to build for release, or `target=template_debug` to build for debug.
+  * Add `target=template_release` to the end to build for release, or `target=template_debug` to build for debug.
 
 
 # Need help?
