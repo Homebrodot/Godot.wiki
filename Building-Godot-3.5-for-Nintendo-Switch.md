@@ -49,7 +49,7 @@ will allow the output of the console to be viewed on PC.
 <details>
 <summary>Why won't my game run in Ryujinx / Yuzu / Skyline?</summary>
 
-Nintendo Switch emulators are currently not capable of running our fork of Godot.
+Nintendo Switch emulators are currently not capable of running our fork of Godot.<br/>
 Please use a real Nintendo Switch with custom firmware.
 
 </details>
