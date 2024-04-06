@@ -44,6 +44,16 @@ If additional debugging is required, sending the NRO file via nxlink
 (make sure to send it to the right place with the -p argument)
 will allow the output of the console to be viewed on PC.
 
+# Frequently Asked Questions
+
+<details>
+<summary>Why won't my game run in Ryujinx / Yuzu / Skyline?</summary>
+
+Nintendo Switch emulators are currently not capable of running our fork of Godot.
+Please use a real Nintendo Switch with custom firmware.
+
+</details>
+
 # Need help?
 
 Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
