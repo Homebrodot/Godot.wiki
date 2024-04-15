@@ -21,7 +21,7 @@
   * [Threading](Porting‐Godot‐4‐Threading)
   * Core
   * Audio
-  * [Input](Porting‐Godot‐4:‐Input)
+  * [Input](Porting-Godot-4%3A-Input)
   * [Exporting](Porting-Godot-4-Exporting)
 
 
