@@ -54,9 +54,5 @@ Please use a real Nintendo Switch with custom firmware.
 
 </details>
 
-# Need help?
-
-Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
-
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [devkitPro pacman]:https://devkitpro.org/wiki/devkitPro_pacman
