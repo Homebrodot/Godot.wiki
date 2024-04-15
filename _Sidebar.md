@@ -15,14 +15,13 @@
 * [Simple SCons guide](SCons-simplified)
 * 2.x
 * 3.x
-  * [Input](Porting‐Godot‐3‐Input
-)
+  * [Input](Porting‐Godot‐3‐Input)
 * [4.x](Porting‐Godot‐4‐Overview)
   * [OS](Porting‐Godot‐4‐OS)
   * [Threading](Porting‐Godot‐4‐Threading)
   * Core
   * Audio
-  * [Input](Porting‐Godot‐4‐Input)
+  * [Input](Porting‐Godot‐4:‐Input)
   * [Exporting](Porting-Godot-4-Exporting)
 
 
