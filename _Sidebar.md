@@ -15,7 +15,7 @@
 * [Simple SCons guide](SCons-simplified)
 * 2.x
 * 3.x
-  * [Input](Porting‐Godot‐3‐Input)
+  * [Input](Porting-Godot-3%3A-Input)
 * [4.x](Porting‐Godot‐4‐Overview)
   * [OS](Porting-Godot-4%3A-OS)
   * [Threading](Porting-Godot-4%3A-Threading)
