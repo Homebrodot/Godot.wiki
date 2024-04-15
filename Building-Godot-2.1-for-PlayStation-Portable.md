@@ -54,9 +54,5 @@ When updating the game on the PSP, just replacing the `data.pck` file is enough.
 The [editor releases] add a `PSP` exporter to the list -
 it will generate a homebrew `EBOOT.PBP` file that can be copied to your PSP under `PSP/GAME`.
 
-# Need help?
-
-Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
-
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [pspdev]:https://pspdev.github.io/
