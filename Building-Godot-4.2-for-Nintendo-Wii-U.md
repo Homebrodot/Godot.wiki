@@ -20,8 +20,3 @@ If you haven't done so already, install the dependencies called for by the [offi
 
 1. Run `scons platform=wiiu` in the root of the repo.
   * Add `target=template_release` to the end to build for release, or `target=template_debug` to build for debug.
-
-
-# Need help?
-
-Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
