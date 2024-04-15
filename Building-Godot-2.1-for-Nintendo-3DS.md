@@ -34,9 +34,5 @@ If you haven't done so already, install the dependencies called for by the [offi
 
 **TODO**
 
-# Need help?
-
-Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
-
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [pspdev]:https://pspdev.github.io/
