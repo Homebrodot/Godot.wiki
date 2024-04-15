@@ -35,4 +35,4 @@ If you haven't done so already, install the dependencies called for by the [offi
 **TODO**
 
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
-[pspdev]:https://pspdev.github.io/
+[devkitPro pacman]:https://devkitpro.org/wiki/devkitPro_pacman
