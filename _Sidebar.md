@@ -17,11 +17,11 @@
 * 3.x
   * [Input](Porting‐Godot‐3‐Input)
 * [4.x](Porting‐Godot‐4‐Overview)
-  * [OS](Porting‐Godot‐4‐OS)
-  * [Threading](Porting‐Godot‐4‐Threading)
+  * [OS](Porting‐Godot‐4%3A‐OS)
+  * [Threading](Porting‐Godot‐4%3A‐Threading)
   * Core
   * Audio
   * [Input](Porting-Godot-4%3A-Input)
-  * [Exporting](Porting-Godot-4-Exporting)
+  * [Exporting](Porting-Godot-4%3A-Exporting)
 
 
