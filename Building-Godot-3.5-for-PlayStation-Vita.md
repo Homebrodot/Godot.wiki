@@ -56,10 +56,6 @@ The [editor releases] add a `Vita` exporter to the list -
 it will generate a homebrew VPK file  that can be installed on
 your PlayStation Vita or PlayStation TV with VitaShell.
 
-# Need help?
-
-Either make an issue on this repo, or join the [Discord](https://discord.gg/mYzXDke5yv "Homebrodot - Godot Homebrew Hub")!
-
 [editor releases]:https://github.com/Homebrodot/godot/releases/latest
 [VitaSDK]:https://vitasdk.org/
 [PVR-PSP2]:https://github.com/GrapheneCt/PVR_PSP2
