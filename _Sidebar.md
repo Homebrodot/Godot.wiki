@@ -19,7 +19,7 @@
 * [4.x](Porting‐Godot‐4‐Overview)
   * [OS](Porting-Godot-4%3A-OS)
   * [Threading](Porting-Godot-4%3A-Threading)
-  * Core
+  * [Core](Porting-Godot-4%3A-Core)
   * Audio
   * [Input](Porting-Godot-4%3A-Input)
   * [Exporting](Porting-Godot-4%3A-Exporting)
