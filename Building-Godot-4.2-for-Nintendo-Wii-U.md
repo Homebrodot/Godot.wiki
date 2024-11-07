@@ -1,3 +1,5 @@
+# WARNING: THIS PORT IS NOT FINISHED, SO THESE INSTRUCTIONS DO NOT WORK
+
 These steps must be done under Linux / Windows Subsystem for Linux (WSL).
 
 ## Dependencies
