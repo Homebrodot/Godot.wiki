@@ -9,7 +9,7 @@
   * [3.5 for Playstation Vita](Building-Godot-3.5-for-Playstation-Vita)
 * 4.x
   * \*New\* Nintendo 3DS
-  * [4.2 for Nintendo Wii U](Building-Godot-4.2-for-Nintendo-Wii-U)
+  * 4.2 for Nintendo Wii U
   * Nintendo Switch
 # [Porting Godot](Porting-Godot)
 * [Simple SCons guide](SCons-simplified)
